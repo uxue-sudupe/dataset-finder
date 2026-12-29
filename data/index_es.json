@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 23:42",
+  "updated_at": "29/12/2026 03:02",
   "n_tables": 2053,
   "data": [
     {
@@ -30483,7 +30483,7 @@
       "variables": ["Territorio Histórico", "Tipo de producto", "Tipo de serie", "Tipo de medida", "Precios", "periodo"],
       "time_var": "periodo",
       "first_period": "2015-01",
-      "last_period": "2026-10",
+      "last_period": "2026-11",
       "frecuencia": "mensual",
       "keywords": "ventas, grandes, superficies, cadenas, alimentación, euskadi, por, territorio, histórico, sector, tipo, serie, medida, precios, periodo, producto",
       "search_text": "ventas en grandes superficies y cadenas de alimentación de la c.a. de euskadi por territorio histórico, sector, tipo de serie, de medida, precios y periodo territorio histórico tipo de producto tipo de serie tipo de medida precios periodo ventas grandes superficies cadenas alimentación euskadi por territorio histórico sector tipo serie medida precios periodo producto 112312 Indice de producción industrial",
@@ -30504,7 +30504,7 @@
       "variables": ["Territorio Histórico", "Tipo de serie", "Tipo de medida", "periodo"],
       "time_var": "periodo",
       "first_period": "2015-01",
-      "last_period": "2026-10",
+      "last_period": "2026-11",
       "frecuencia": "mensual",
       "keywords": "personal, ocupado, grandes, superficies, cadenas, alimentación, euskadi, por, territorio, histórico, tipo, serie, medida, periodo",
       "search_text": "personal ocupado en grandes superficies y cadenas de alimentación de la c.a. de euskadi por territorio histórico, tipo de serie, de medida y periodo territorio histórico tipo de serie tipo de medida periodo personal ocupado grandes superficies cadenas alimentación euskadi por territorio histórico tipo serie medida periodo 112312 Indice de producción industrial",
